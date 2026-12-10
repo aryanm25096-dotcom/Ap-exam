@@ -1,0 +1,587 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syllabus Explorer — ByteCat AP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5812c65b774f420c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-lavender': '#E7DEFF',
+        'on-pastel-lavender': '#1E0955',
+        'pastel-yellow': '#FEF0A6',
+        'on-pastel-yellow': '#2B2200',
+        'pastel-mint': '#C7F2D9',
+        'on-pastel-mint': '#002115',
+        'pastel-blue': '#C6E6FB',
+        'on-pastel-blue': '#001E30',
+        'success': '#166B4F',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6100',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B1B1E',
+        'light-on-primary-container': '#E4E1E6',
+        'light-secondary': '#62539C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E7DEFF',
+        'light-on-secondary-container': '#33246A',
+        'light-tertiary': '#166B4F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C7F2D9',
+        'light-on-tertiary-container': '#002115',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F8',
+        'light-on-background': '#1C1B1C',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#EBE7E7',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDED',
+        'light-surface-container-high': '#EBE7E7',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1C',
+        'light-surface-variant': '#E4E1E7',
+        'light-on-surface-variant': '#47464B',
+        'light-outline': '#1C1B1C',
+        'light-outline-variant': '#C8C5CB',
+        'light-inverse-surface': '#1C1B1C',
+        'light-inverse-on-surface': '#F4F0EF',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#1C1B1C',
+        'dark-primary-container': '#303033',
+        'dark-on-primary-container': '#E4E1E6',
+        'dark-secondary': '#CCBEFF',
+        'dark-on-secondary': '#33246A',
+        'dark-secondary-container': '#4A3B82',
+        'dark-on-secondary-container': '#E7DEFF',
+        'dark-tertiary': '#88D6B4',
+        'dark-on-tertiary': '#003827',
+        'dark-tertiary-container': '#00513A',
+        'dark-on-tertiary-container': '#C7F2D9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#0E0E0E',
+        'dark-surface-bright': '#2B2A2A',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-surface-container-highest': '#353435',
+        'dark-on-surface': '#E5E2E1',
+        'dark-surface-variant': '#47464B',
+        'dark-on-surface-variant': '#C8C5CB',
+        'dark-outline': '#919095',
+        'dark-outline-variant': '#47464B',
+        'dark-inverse-surface': '#E5E2E1',
+        'dark-inverse-on-surface': '#1C1B1C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+        'code': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'code-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Playfair:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body min-h-screen">
+
+  <div class="flex min-h-screen">
+    <!-- Persistent Left Sidebar (Shell Parity with Student Dashboard) -->
+    <aside class="hidden lg:flex w-64 min-h-screen bg-light-surface-bright dark:bg-dark-surface-container-low border-r border-light-outline dark:border-dark-outline-variant flex-col justify-between p-gutter-md flex-shrink-0">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between px-2 pt-1">
+          <a href="../landing-page/LandingPage.html" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-full bg-pastel-yellow border border-light-outline flex items-center justify-center">
+              <i data-lucide="cat" class="w-4 h-4 text-on-pastel-yellow"></i>
+            </span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">ByteCat</span>
+          </a>
+          <span class="px-2 py-0.5 rounded-full bg-pastel-lavender text-on-pastel-lavender border border-light-outline font-label text-label-sm">AP CS</span>
+        </div>
+
+        <nav aria-label="Workspace navigation" class="flex flex-col gap-1">
+          <a href="../student-dashboard/StudentDashboard.html" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">
+            <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a href="SyllabusExplorer.html" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full bg-light-primary text-light-on-primary border border-light-outline font-label text-label-lg">
+            <i data-lucide="book-open" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">My Syllabus</span>
+          </a>
+          <a href="#learning" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Learning Mode</span>
+          </a>
+          <a href="#quiz" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="check-square" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Quiz Mode</span>
+          </a>
+          <a href="#coding" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="code-2" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Coding Practice</span>
+          </a>
+          <a href="#mock" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="file-clock" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Mock Tests</span>
+          </a>
+          <a href="#flashcards" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="layers" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Flashcards</span>
+          </a>
+          <a href="#notes" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="notebook-pen" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">My Notes</span>
+          </a>
+          <a href="#bookmarks" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="bookmark" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Bookmarks</span>
+          </a>
+          <a href="#analytics" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Progress &amp; Analytics</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-sm px-3 py-2 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <i data-lucide="settings" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <div class="bg-pastel-lavender text-on-pastel-lavender border border-light-outline rounded-md p-3 flex items-center gap-gutter-sm">
+          <i data-lucide="upload-cloud" class="w-4 h-4 flex-shrink-0"></i>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm">Official syllabus JSON ready to customize anytime.</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Syllabus Explorer -->
+    <main class="flex-1 p-gutter-md md:p-gutter-xl max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+            Syllabus Explorer
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            Data-driven AP curriculum. Expand any chapter to learn, practice code, or take a topic quiz.
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="import-syllabus-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-bright text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-pastel-lavender transition-colors duration-state-change">
+            <i data-lucide="file-json" class="w-4 h-4"></i>
+            <span data-design-text-token="label-lg">Customize Official Syllabus</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Search & Filter Bar -->
+      <section class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+        <div class="relative flex-1 max-w-md">
+          <i data-lucide="search" class="w-4 h-4 text-light-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <input id="syllabus-search" type="search" placeholder="Search chapters or topics..." class="w-full pl-10 pr-4 py-2 rounded-full bg-light-surface-bright border border-light-outline font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:ring-2 focus:ring-light-outline">
+        </div>
+
+        <div id="filter-chips" class="flex flex-wrap items-center gap-gutter-xs">
+          <button type="button" data-filter="all" class="filter-btn px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-outline font-label text-label-lg">All topics</button>
+          <button type="button" data-filter="not-started" class="filter-btn px-gutter-md py-1.5 rounded-full bg-light-surface-bright text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-light-surface-container">Not started</button>
+          <button type="button" data-filter="in-progress" class="filter-btn px-gutter-md py-1.5 rounded-full bg-light-surface-bright text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-pastel-lavender">In progress</button>
+          <button type="button" data-filter="completed" class="filter-btn px-gutter-md py-1.5 rounded-full bg-light-surface-bright text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-pastel-mint">Completed</button>
+          <button type="button" data-filter="needs-revision" class="filter-btn px-gutter-md py-1.5 rounded-full bg-light-surface-bright text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-pastel-yellow">Needs revision</button>
+        </div>
+      </section>
+
+      <!-- Dynamic Chapters Container -->
+      <section id="chapters-list" class="flex flex-col gap-gutter-md"></section>
+    </main>
+  </div>
+
+  <!-- Data-Driven Syllabus Script (Easily replaceable with official AP syllabus JSON) -->
+  <script>
+    const SYLLABUS_DATA = [
+      {
+        id: "ch-1",
+        number: "Chapter 01",
+        title: "Backend & Node.js Fundamentals",
+        difficulty: "Easy",
+        estimatedTime: "2.5 hrs",
+        expanded: true,
+        topics: [
+          { id: "t-1-1", title: "Backend vs Frontend & Client/Server Architecture", status: "completed", bookmarked: false },
+          { id: "t-1-2", title: "What a Server Actually Is & Why Backend Is Needed", status: "completed", bookmarked: false },
+          { id: "t-1-3", title: "Why Node.js & Node.js Architecture (Event Loop)", status: "in-progress", bookmarked: true }
+        ]
+      },
+      {
+        id: "ch-2",
+        number: "Chapter 02",
+        title: "Node.js Modules & Core APIs",
+        difficulty: "Easy",
+        estimatedTime: "2 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-2-1", title: "CommonJS (require, module.exports) vs ES Modules", status: "completed", bookmarked: false },
+          { id: "t-2-2", title: "Built-in, Custom & Third-Party Modules", status: "completed", bookmarked: false },
+          { id: "t-2-3", title: "process, __dirname & __filename", status: "in-progress", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-3",
+        number: "Chapter 03",
+        title: "Event Emitter & Streams",
+        difficulty: "Medium",
+        estimatedTime: "2.5 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-3-1", title: "Observer Pattern & EventEmitter (on, once, emit)", status: "completed", bookmarked: true },
+          { id: "t-3-2", title: "Streams & fs.createReadStream()", status: "needs-revision", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-4",
+        number: "Chapter 04",
+        title: "HTTP & Web Servers",
+        difficulty: "Medium",
+        estimatedTime: "3.5 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-4-1", title: "Why Web Servers Exist & HTTP Request/Response", status: "completed", bookmarked: false },
+          { id: "t-4-2", title: "Headers, Status Codes, HTTP Methods & Content Negotiation", status: "in-progress", bookmarked: true },
+          { id: "t-4-3", title: "Serialization/Deserialization & JSON", status: "completed", bookmarked: false },
+          { id: "t-4-4", title: "Building a Server with Node's http Module, Ports & listen()", status: "not-started", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-5",
+        number: "Chapter 05",
+        title: "Routing & HTTP Concepts",
+        difficulty: "Easy",
+        estimatedTime: "2 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-5-1", title: "Routes, POST Requests & URL Structure", status: "completed", bookmarked: false },
+          { id: "t-5-2", title: "Route Parameters, Query Parameters & Idempotency", status: "in-progress", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-6",
+        number: "Chapter 06",
+        title: "Express.js & Middleware",
+        difficulty: "Medium",
+        estimatedTime: "4 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-6-1", title: "Why Express, Creating an App & Static/Dynamic Routes", status: "completed", bookmarked: false },
+          { id: "t-6-2", title: "Route/Query Params, JSON Responses & 404 Handling", status: "completed", bookmarked: false },
+          { id: "t-6-3", title: "Custom, Route-Level, App-Level & Error Middleware", status: "needs-revision", bookmarked: true },
+          { id: "t-6-4", title: "express.json(), express.urlencoded() & Middleware Chaining", status: "in-progress", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-7",
+        number: "Chapter 07",
+        title: "REST API + Application Architecture",
+        difficulty: "Medium",
+        estimatedTime: "3 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-7-1", title: "Express Router, REST Principles, Endpoint Design & CRUD", status: "in-progress", bookmarked: false },
+          { id: "t-7-2", title: "Static Files: express.static(), sendFile() & Express + Filesystem", status: "not-started", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-8",
+        number: "Chapter 08",
+        title: "MVC Architecture",
+        difficulty: "Medium",
+        estimatedTime: "2 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-8-1", title: "Models, Views & Controllers Separation in Express", status: "not-started", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-9",
+        number: "Chapter 09",
+        title: "Databases, PostgreSQL & Prisma ORM",
+        difficulty: "Hard",
+        estimatedTime: "6 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-9-1", title: "Persistence, Filesystem Problems, Race Conditions & Large Datasets", status: "completed", bookmarked: false },
+          { id: "t-9-2", title: "Relationships, Constraints & Data Rules", status: "in-progress", bookmarked: false },
+          { id: "t-9-3", title: "PostgreSQL Driver (pg): Single Connection vs Pool & Raw SQL", status: "needs-revision", bookmarked: true },
+          { id: "t-9-4", title: "Driver vs ORM: Prisma Models, Migrations, CRUD & Seeding", status: "not-started", bookmarked: false },
+          { id: "t-9-5", title: "Prisma Relations & Queries (where, some, every, none, include)", status: "not-started", bookmarked: false },
+          { id: "t-9-6", title: "Comparison Operators, Pagination (skip/take) & Sorting (orderBy)", status: "not-started", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-10",
+        number: "Chapter 10",
+        title: "Authentication + Session-Based Auth",
+        difficulty: "Hard",
+        estimatedTime: "4.5 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-10-1", title: "What Is Auth, Why It Exists & Factors (Password, Phone, Biometrics)", status: "completed", bookmarked: false },
+          { id: "t-10-2", title: "Stateless HTTP, Register/Login/Logout Flow & Sessions vs Tokens", status: "in-progress", bookmarked: false },
+          { id: "t-10-3", title: "Cookies: How They Work, Properties, Setting & Accessing", status: "not-started", bookmarked: false },
+          { id: "t-10-4", title: "Session-Based Auth: Session vs DB, Session Flow, Expiry & Hashing", status: "not-started", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-11",
+        number: "Chapter 11",
+        title: "Token-Based Authentication & JWT",
+        difficulty: "Hard",
+        estimatedTime: "4.5 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-11-1", title: "Sessions vs Tokens, Password Hashing & Login/Registration Flow", status: "not-started", bookmarked: false },
+          { id: "t-11-2", title: "JWT Deep Dive & Authentication Middleware", status: "not-started", bookmarked: true },
+          { id: "t-11-3", title: "Pitfalls: Cookies vs Headers, Token Expiry & Refresh Tokens", status: "not-started", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-12",
+        number: "Chapter 12",
+        title: "Authorization (RBAC)",
+        difficulty: "Medium",
+        estimatedTime: "2 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-12-1", title: "Role-Based Access Control & Permission Guards", status: "not-started", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-13",
+        number: "Chapter 13",
+        title: "OAuth 2.0",
+        difficulty: "Hard",
+        estimatedTime: "2.5 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-13-1", title: "OAuth 2.0 Flows, Scopes & Third-Party Sign-In", status: "not-started", bookmarked: false }
+        ]
+      },
+      {
+        id: "ch-14",
+        number: "Chapter 14",
+        title: "WebSockets & Real-Time APIs",
+        difficulty: "Medium",
+        estimatedTime: "2.5 hrs",
+        expanded: false,
+        topics: [
+          { id: "t-14-1", title: "HTTP vs Polling vs WebSockets & Socket APIs", status: "not-started", bookmarked: false }
+        ]
+      }
+    ];
+
+    let activeFilter = "all";
+    let searchQuery = "";
+
+    const statusBadge = (status) => {
+      const map = {
+        "completed": { label: "Completed", cls: "bg-pastel-mint text-on-pastel-mint" },
+        "in-progress": { label: "In progress", cls: "bg-pastel-lavender text-on-pastel-lavender" },
+        "needs-revision": { label: "Needs revision", cls: "bg-pastel-yellow text-on-pastel-yellow" },
+        "not-started": { label: "Not started", cls: "bg-light-surface-container text-light-on-surface-variant" }
+      };
+      const item = map[status] || map["not-started"];
+      return `<span class="px-2.5 py-0.5 rounded-full border border-light-outline font-label text-label-sm ${item.cls}">${item.label}</span>`;
+    };
+
+    const difficultyBadge = (diff) => {
+      const map = {
+        "Easy": "bg-pastel-mint text-on-pastel-mint",
+        "Medium": "bg-pastel-blue text-on-pastel-blue",
+        "Hard": "bg-pastel-lavender text-on-pastel-lavender"
+      };
+      return `<span class="px-2.5 py-0.5 rounded-full border border-light-outline font-label text-label-sm ${map[diff] || ''}">${diff}</span>`;
+    };
+
+    function renderSyllabus() {
+      const container = document.getElementById("chapters-list");
+      container.innerHTML = "";
+
+      SYLLABUS_DATA.forEach((chapter) => {
+        const total = chapter.topics.length;
+        const completed = chapter.topics.filter(t => t.status === "completed").length;
+        const pct = Math.round((completed / total) * 100);
+
+        const filteredTopics = chapter.topics.filter(t => {
+          const matchesFilter = activeFilter === "all" || t.status === activeFilter;
+          const matchesSearch = !searchQuery ||
+            chapter.title.toLowerCase().includes(searchQuery) ||
+            t.title.toLowerCase().includes(searchQuery);
+          return matchesFilter && matchesSearch;
+        });
+
+        if (filteredTopics.length === 0 && (activeFilter !== "all" || searchQuery)) return;
+
+        const card = document.createElement("article");
+        card.className = "bg-light-surface-bright border border-light-outline rounded-lg overflow-hidden shadow-[0_3px_0_#1C1B1C]";
+
+        card.innerHTML = `
+          <button type="button" data-toggle="${chapter.id}" class="w-full text-left p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <span class="font-code text-label-sm text-light-on-surface-variant">${chapter.number}</span>
+                ${difficultyBadge(chapter.difficulty)}
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant">
+                  <i data-lucide="clock" class="w-3.5 h-3.5"></i> ${chapter.estimatedTime}
+                </span>
+              </div>
+              <h2 class="font-headline text-headline-md text-light-on-surface">${chapter.title}</h2>
+            </div>
+
+            <div class="flex items-center gap-gutter-md flex-shrink-0">
+              <div class="flex flex-col items-end gap-1 min-w-36">
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums">${completed} / ${total} topics (${pct}%)</span>
+                <div class="w-36 h-2 rounded-full bg-light-surface-container border border-light-outline overflow-hidden">
+                  <div class="h-full bg-pastel-mint border-r border-light-outline" style="width: ${pct}%;"></div>
+                </div>
+              </div>
+              <i data-lucide="${chapter.expanded ? 'chevron-up' : 'chevron-down'}" class="w-5 h-5 text-light-on-surface"></i>
+            </div>
+          </button>
+
+          <div class="${chapter.expanded ? 'block' : 'hidden'} border-t border-light-outline-variant p-gutter-md bg-light-surface-container-low flex flex-col gap-gutter-sm">
+            ${filteredTopics.map(topic => `
+              <div class="p-gutter-md rounded-md bg-light-surface-bright border border-light-outline flex flex-col md:flex-row md:items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" data-bookmark="${topic.id}" aria-label="Bookmark topic" class="w-8 h-8 rounded-full border border-light-outline flex items-center justify-center ${topic.bookmarked ? 'bg-pastel-yellow' : 'bg-light-surface-bright'}">
+                    <i data-lucide="bookmark" class="w-4 h-4"></i>
+                  </button>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">${topic.title}</h3>
+                    <div class="mt-1">${statusBadge(topic.status)}</div>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <button type="button" class="px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-outline font-label text-label-sm hover:-translate-y-0.5 transition-transform duration-state-change">Learn</button>
+                  <button type="button" class="px-3 py-1.5 rounded-full bg-pastel-mint text-on-pastel-mint border border-light-outline font-label text-label-sm hover:-translate-y-0.5 transition-transform duration-state-change">Practice</button>
+                  <button type="button" class="px-3 py-1.5 rounded-full bg-pastel-lavender text-on-pastel-lavender border border-light-outline font-label text-label-sm hover:-translate-y-0.5 transition-transform duration-state-change">Quiz</button>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        container.appendChild(card);
+      });
+
+      if (window.lucide) lucide.createIcons();
+
+      document.querySelectorAll("[data-toggle]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const ch = SYLLABUS_DATA.find(c => c.id === btn.dataset.toggle);
+          if (ch) {
+            ch.expanded = !ch.expanded;
+            renderSyllabus();
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-bookmark]").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          SYLLABUS_DATA.forEach(ch => {
+            const t = ch.topics.find(top => top.id === btn.dataset.bookmark);
+            if (t) t.bookmarked = !t.bookmarked;
+          });
+          renderSyllabus();
+        });
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderSyllabus();
+
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeFilter = btn.dataset.filter;
+          document.querySelectorAll(".filter-btn").forEach(b => {
+            b.classList.remove("bg-light-primary", "text-light-on-primary");
+            b.classList.add("bg-light-surface-bright", "text-light-on-surface");
+          });
+          btn.classList.remove("bg-light-surface-bright", "text-light-on-surface");
+          btn.classList.add("bg-light-primary", "text-light-on-primary");
+          renderSyllabus();
+        });
+      });
+
+      document.getElementById("syllabus-search").addEventListener("input", (e) => {
+        searchQuery = e.target.value.trim().toLowerCase();
+        renderSyllabus();
+      });
+    });
+  </script>
+
+
+</body></html>
