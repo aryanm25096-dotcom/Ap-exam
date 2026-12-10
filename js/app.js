@@ -226,12 +226,12 @@
                 <i data-lucide="book-open" class="w-3.5 h-3.5"></i> Made by learner, made for learners · Advanced Programming Exam Prep
               </span>
 
-              <h1 class="font-headline text-display-lg-mobile md:text-display-lg max-w-xl">
-                Your AP journey, all in one place.
+              <h1 class="font-headline text-display-lg-mobile md:text-display-lg max-w-2xl">
+                1 din padho, 2 din padho, 4 din padho — kitna bhe padhlo, but AP nahi hoga!
               </h1>
 
               <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-lg">
-                Learn concepts, write code, solve challenges and prepare for your Advanced Programming exam — one little step at a time.
+                Try try, but don't cry — so try, maybe pass ho jao AP mai!
               </p>
 
               <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-1">
